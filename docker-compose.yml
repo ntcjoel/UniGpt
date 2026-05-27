@@ -1,0 +1,11 @@
+services:
+  unigpt:
+    build: .
+    container_name: unigpt
+    restart: unless-stopped
+    ports:
+      - "1928:1928"
+    environment:
+      - DS_KEY=${DS_KEY}
+    volumes:
+      - ./data:/data
